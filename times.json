@@ -1,0 +1,37 @@
+{
+  "times": [
+    {
+      "id": 1,
+      "nome": "AJEC",
+      "sigla": "AJC",
+      "escudo": "imagens/escudos/ajec.png",
+      "corPrimaria": "#0055cc",
+      "corSecundaria": "#ffffff",
+      "corTerciaria": "#d61f26",
+
+      "tecnico": "",
+      "capitao": "",
+      "fundacao": "",
+      "cidade": "",
+      "estado": "BA",
+
+      "ativo": true,
+
+      "jogadores": [
+        {
+          "id": 1,
+          "nome": "Davi",
+          "numero": 10,
+          "foto": "imagens/jogadores/davi.jpg",
+          "posicao": "Fixo",
+          "idade": 0,
+          "gols": 0,
+          "assistencias": 0,
+          "amarelos": 0,
+          "vermelhos": 0,
+          "ativo": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>1º Torneio 3x3</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!--==========================
+TOPO
+===========================-->
+
+<header class="topo">
+
+    <div class="ticker">
+
+        <span class="live-dot"></span>
+
+        <span id="statusTopo">
+            Bem-vindo ao 1º Torneio 3x3
+        </span>
+
+    </div>
+
+    <div class="logo-area">
+
+        <h1>1º TORNEIO 3x3</h1>
+
+    </div>
+
+</header>
+
+<!--==========================
+BANNER
+===========================-->
+
+<section class="banner">
+
+    <img src="imagens/banner.jpg" alt="Banner">
+
+    <div class="banner-overlay">
+
+        <h2>O FUTEBOL MAIS RÁPIDO DA CIDADE</h2>
+
+        <p>
+            Acompanhe jogos, estatísticas e equipes em tempo real.
+        </p>
+
+        <button id="btnRegulamento">
+            Regulamento
+        </button>
+
+    </div>
+
+</section>
+
+<!--==========================
+MENU
+===========================-->
+
+<nav class="menu">
+
+    <button class="aba ativa" data-aba="jogos">
+        ⚽ Jogos
+    </button>
+
+    <button class="aba" data-aba="estatisticas">
+        📊 Estatísticas
+    </button>
+
+    <button class="aba" data-aba="times">
+        🛡️ Times
+    </button>
+
+</nav>
+
+<main>
+
+<!--==========================
+ABA JOGOS
+===========================-->
+
+<section id="jogos" class="conteudo ativo">
+
+    <h2 class="tituloSecao">
+
+        Jogos
+
+    </h2>
+
+    <div id="listaJogos">
+
+        <div id="listaJogos"></div> 
+
+    </div>
+
+</section>
+
+<!--==========================
+ABA ESTATÍSTICAS
+===========================-->
+
+<section id="estatisticas" class="conteudo">
+
+    <h2 class="tituloSecao">
+        Estatísticas
+    </h2>
+
+    <div id="artilharia"></div>
+
+    <div id="assistencias"></div>
+
+    <div id="amarelos"></div>
+
+    <div id="vermelhos"></div>
+
+</section>
+
+<!--==========================
+ABA TIMES
+===========================-->
+
+<section id="times" class="conteudo">
+
+    <h2 class="tituloSecao">
+        Times
+    </h2>
+
+    <div class="lista-times" id="listaTimes"></div>
+    
+</section>
+
+<!--====================================
+MODAL DOS TIMES
+=====================================-->
+
+<div class="modal" id="modalTime">
+
+    <div class="modal-content">
+
+        <button class="fechar-modal" id="fecharModal">
+            ✕
+        </button>
+
+        <div class="cabecalho-time">
+
+            <img id="modalEscudo" src="" alt="Escudo">
+
+            <div>
+
+                <h2 id="modalNomeTime">Nome do Time</h2>
+
+                <p>Elenco</p>
+
+            </div>
+
+        </div>
+
+        <div class="lista-jogadores" id="listaJogadores">
+
+            <!-- Jogador -->
+
+            <div class="jogador">
+
+                <img src="imagens/jogadores/padrao.png" alt="Jogador">
+
+                <span>Nome do Jogador</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!--====================================
+RODAPÉ
+=====================================-->
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="footer-bloco">
+
+            <h3>Organização</h3>
+
+            <ul>
+
+                <li>Davi Menezes</li>
+
+                <li>Kaique</li>
+
+            </ul>
+
+        </div>
+
+        <div class="footer-bloco">
+
+            <h3>Apoiadores</h3>
+
+            <ul>
+
+                <li>Amon</li>
+
+                <li>Barba Cena</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <div class="copyright">
+
+        © 2026 • 1º Torneio 3x3
+
+    </div>
+
+</footer>
+
+<!--====================================
+SCRIPTS
+=====================================-->
+
+<script src="js/script.js"></script>
+
+</main>
+<script>
+alert("Site carregou");
+</script>
+</body>
+
+</html>

@@ -1,0 +1,76 @@
+{
+  "torneio": {
+    "nome": "1º Torneio 3x3",
+    "edicao": "1ª Edição",
+    "ano": 2026,
+    "descricao": "O futebol mais rápido da cidade.",
+    "status": "Em breve"
+  },
+
+  "visual": {
+    "logo": "imagens/logo.png",
+    "banner": "imagens/banner.jpg",
+    "favicon": "imagens/favicon.png",
+    "tema": {
+      "primaria": "#d61f26",
+      "secundaria": "#27ae60",
+      "fundo": "#111111",
+      "cards": "#1b1b1b",
+      "texto": "#ffffff"
+    }
+  },
+
+  "informacoes": {
+    "cidade": "A definir",
+    "estado": "Bahia",
+    "local": "A definir",
+    "dataInicio": "Em breve",
+    "dataFim": "Em breve",
+    "horarioInicio": "A definir"
+  },
+
+  "competicao": {
+    "modalidade": "Futebol 3x3",
+    "formato": "A definir",
+    "maximoTimes": 0,
+    "jogadoresPorEquipe": 0,
+    "tempoDeJogo": "A definir",
+    "valorInscricao": "A definir"
+  },
+
+  "regulamento": {
+    "arquivo": "",
+    "ultimaAtualizacao": "",
+    "ativo": false
+  },
+
+  "barraSuperior": {
+    "mensagem": "Bem-vindo ao 1º Torneio 3x3",
+    "aoVivo": false
+  },
+
+  "organizacao": {
+    "organizadores": [
+      "Davi Menezes",
+      "Kaique"
+    ],
+    "apoiadores": [
+      "Amon",
+      "Barba Cena"
+    ]
+  },
+
+  "contato": {
+    "telefone": "",
+    "whatsapp": "",
+    "email": "",
+    "instagram": "",
+    "facebook": "",
+    "youtube": "",
+    "site": ""
+  },
+
+  "patrocinadores": {
+    "mostrarNoSite": true
+  }
+}

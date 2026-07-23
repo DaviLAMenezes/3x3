@@ -1,0 +1,43 @@
+{
+  "jogos": [
+    {
+      "id": 1,
+      "rodada": 1,
+      "fase": "Fase de Grupos",
+
+      "data": "2026-08-15",
+      "hora": "19:00",
+
+      "local": "A definir",
+
+      "mandante": 1,
+      "visitante": 2,
+
+      "placarMandante": 0,
+      "placarVisitante": 0,
+
+      "status": "Em breve",
+
+      "tempo": "",
+
+      "encerrado": false,
+
+      "observacoes": "",
+
+      "eventos": [
+        {
+          "tipo": "gol",
+          "time": 1,
+          "jogador": "",
+          "minuto": 3
+        },
+        {
+          "tipo": "cartao_amarelo",
+          "time": 2,
+          "jogador": "",
+          "minuto": 7
+        }
+      ]
+    }
+  ]
+}

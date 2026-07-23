@@ -1,0 +1,68 @@
+{
+  "artilharia": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "gols": 0
+    }
+  ],
+
+  "assistencias": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "assistencias": 0
+    }
+  ],
+
+  "cartoesAmarelos": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "quantidade": 0
+    }
+  ],
+
+  "cartoesVermelhos": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "quantidade": 0
+    }
+  ],
+
+  "melhorJogador": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "premios": 0
+    }
+  ],
+
+  "goleiros": [
+    {
+      "jogadorId": 1,
+      "timeId": 1,
+      "defesas": 0,
+      "cleanSheets": 0
+    }
+  ],
+
+  "fairPlay": [
+    {
+      "timeId": 1,
+      "pontuacao": 0
+    }
+  ],
+
+  "times": [
+    {
+      "timeId": 1,
+      "golsMarcados": 0,
+      "golsSofridos": 0,
+      "vitorias": 0,
+      "empates": 0,
+      "derrotas": 0
+    }
+  ]
+}

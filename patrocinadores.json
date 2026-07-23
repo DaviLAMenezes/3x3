@@ -1,0 +1,37 @@
+{
+  "patrocinadores": [
+    {
+      "id": 1,
+      "nome": "A definir",
+      "logo": "",
+      "link": "",
+      "categoria": "Patrocinador",
+      "ativo": true,
+      "ordem": 1
+    }
+  ],
+
+  "apoiadores": [
+    {
+      "id": 1,
+      "nome": "A definir",
+      "logo": "",
+      "link": "",
+      "categoria": "Apoiador",
+      "ativo": true,
+      "ordem": 1
+    }
+  ],
+
+  "parceiros": [
+    {
+      "id": 1,
+      "nome": "A definir",
+      "logo": "",
+      "link": "",
+      "categoria": "Parceiro",
+      "ativo": true,
+      "ordem": 1
+    }
+  ]
+}

@@ -1,0 +1,1074 @@
+/* =================================
+   RESET GERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #111111;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+}
+
+
+/* =================================
+   CORES DO PROJETO
+================================= */
+
+:root {
+
+    --vermelho: #d61f26;
+    --vermelho-escuro: #9e151a;
+    --verde: #27ae60;
+    --preto: #111111;
+    --card: #1b1b1b;
+    --cinza: #252525;
+    --branco: #ffffff;
+
+}
+
+
+/* =================================
+   TOPO
+================================= */
+
+.topo {
+
+    width: 100%;
+    background: #0c0c0c;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+
+
+/* Barra superior */
+
+.ticker {
+
+    height: 38px;
+    background: var(--vermelho);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+}
+
+
+/* Bolinha ao vivo */
+
+.live-dot {
+
+    width: 10px;
+    height: 10px;
+
+    background: #00ff66;
+
+    border-radius: 50%;
+
+    animation: pulse 1.5s infinite;
+
+}
+
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.4);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+
+/* Logo */
+
+.logo-area {
+
+    text-align: center;
+    padding: 18px 10px;
+
+}
+
+
+.logo-area h1 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 42px;
+
+    letter-spacing: 2px;
+
+    color: var(--branco);
+
+}
+
+
+.logo-area p {
+
+    color: #cccccc;
+
+    font-size: 13px;
+
+    margin-top: 4px;
+
+}
+
+
+/* =================================
+   BANNER
+================================= */
+
+.banner {
+
+    width: 100%;
+
+    height: 330px;
+
+    position: relative;
+
+    overflow: hidden;
+
+}
+
+
+.banner img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+/* Escurecimento da imagem */
+
+.banner::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,0.85),
+        rgba(0,0,0,0.35)
+    );
+
+}
+
+
+
+.banner-overlay {
+
+    position: absolute;
+
+    z-index: 2;
+
+    left: 30px;
+
+    bottom: 40px;
+
+    max-width: 500px;
+
+}
+
+
+.banner-overlay h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 42px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.banner-overlay p {
+
+    margin-top: 10px;
+
+    color: #dddddd;
+
+    font-size: 15px;
+
+}
+
+
+/* Botão regulamento */
+
+.banner-overlay button {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background: var(--vermelho);
+
+    color: white;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+
+.banner-overlay button:hover {
+
+    background: var(--vermelho-escuro);
+
+    transform: translateY(-3px);
+
+}
+
+
+/* =================================
+   MENU DE ABAS
+================================= */
+
+.menu {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    padding: 15px;
+
+    background: #151515;
+
+}
+
+
+.aba {
+
+    background: transparent;
+
+    color: #bbbbbb;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: .3s;
+
+}
+
+
+.aba:hover {
+
+    color: white;
+
+}
+
+
+.aba.ativa {
+
+    background: var(--vermelho);
+
+    color: white;
+
+}
+
+
+/* =================================
+   CONTEÚDO GERAL
+================================= */
+
+main {
+
+    width: 100%;
+
+}
+
+
+.conteudo {
+
+    display: none;
+
+    padding: 20px;
+
+}
+
+
+.conteudo.ativo {
+
+    display: block;
+
+}
+
+
+.tituloSecao {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 35px;
+
+    letter-spacing: 1px;
+
+    border-left: 5px solid var(--vermelho);
+
+    padding-left: 12px;
+
+    margin-bottom: 20px;
+
+}
+
+/* =================================
+   CARDS DE JOGOS
+================================= */
+
+#listaJogos {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+}
+
+
+.card-jogo {
+
+    background: var(--card);
+
+    border-radius: 15px;
+
+    padding: 18px;
+
+    border: 1px solid #292929;
+
+    transition: .3s;
+
+}
+
+
+.card-jogo:hover {
+
+    transform: translateY(-3px);
+
+    border-color: var(--vermelho);
+
+}
+
+
+/* Status da partida */
+
+.status-jogo {
+
+    width: max-content;
+
+    padding: 5px 12px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* Finalizado */
+
+.finalizado {
+
+    background: #333;
+
+    color: white;
+
+}
+
+
+/* Ao vivo */
+
+.ao-vivo {
+
+    background: var(--verde);
+
+    color: white;
+
+}
+
+
+/* Em breve */
+
+.em-breve {
+
+    background: var(--vermelho);
+
+    color: white;
+
+}
+
+
+/* Times dentro do jogo */
+
+.times {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+}
+
+
+.time {
+
+    width: 35%;
+
+    text-align: center;
+
+}
+
+
+.time img {
+
+    width: 65px;
+
+    height: 65px;
+
+    object-fit: contain;
+
+    margin: auto;
+
+}
+
+
+.time span {
+
+    display: block;
+
+    margin-top: 8px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+}
+
+
+/* Placar */
+
+.placar {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    font-size: 30px;
+
+    font-weight: 700;
+
+}
+
+
+.placar span {
+
+    color: #aaa;
+
+}
+
+
+
+/* =================================
+   ESTATÍSTICAS
+================================= */
+
+
+.grid-estatisticas {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+}
+
+
+
+.card-estatistica {
+
+    background: var(--card);
+
+    border-radius: 15px;
+
+    padding: 18px;
+
+    border: 1px solid #292929;
+
+}
+
+
+.titulo-card {
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+
+    border-bottom: 2px solid var(--vermelho);
+
+    padding-bottom: 8px;
+
+}
+
+
+.linha-estatistica {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #222;
+
+    padding: 10px;
+
+    margin-bottom: 8px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+}
+
+
+.linha-estatistica strong {
+
+    color: var(--vermelho);
+
+    font-size: 18px;
+
+}
+
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+
+@media(max-width:700px){
+
+
+    .grid-estatisticas {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .times {
+
+        gap: 5px;
+
+    }
+
+
+    .time img {
+
+        width: 50px;
+
+        height: 50px;
+
+    }
+
+
+    .time span {
+
+        font-size: 12px;
+
+    }
+
+
+    .placar {
+
+        font-size: 24px;
+
+    }
+
+
+}
+
+/* =================================
+   TIMES
+================================= */
+
+.lista-times {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 15px;
+
+}
+
+
+.card-time {
+
+    background: var(--card);
+
+    border: 1px solid #292929;
+
+    border-radius: 15px;
+
+    padding: 20px 10px;
+
+    text-align: center;
+
+    transition: .3s;
+
+    cursor: pointer;
+
+}
+
+
+.card-time:hover {
+
+    transform: translateY(-5px);
+
+    border-color: var(--vermelho);
+
+}
+
+
+.card-time img {
+
+    width: 90px;
+
+    height: 90px;
+
+    object-fit: contain;
+
+    margin: auto;
+
+}
+
+
+.card-time h3 {
+
+    margin-top: 12px;
+
+    font-size: 15px;
+
+}
+
+
+
+/* =================================
+   MODAL DOS TIMES
+================================= */
+
+.modal {
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.85);
+
+    display: none;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 2000;
+
+    padding: 20px;
+
+}
+
+
+.modal.ativo {
+
+    display: flex;
+
+}
+
+
+
+.modal-content {
+
+    width: 100%;
+
+    max-width: 450px;
+
+    background: #171717;
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    position: relative;
+
+    animation: aparecer .3s;
+
+}
+
+
+
+@keyframes aparecer {
+
+    from {
+
+        opacity: 0;
+
+        transform: scale(.8);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: scale(1);
+
+    }
+
+}
+
+
+
+.fechar-modal {
+
+    position: absolute;
+
+    right: 15px;
+
+    top: 15px;
+
+    background: var(--vermelho);
+
+    color: white;
+
+    width: 35px;
+
+    height: 35px;
+
+    border-radius: 50%;
+
+    font-size: 18px;
+
+}
+
+
+
+.cabecalho-time {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-bottom: 25px;
+
+}
+
+
+.cabecalho-time img {
+
+    width: 70px;
+
+    height: 70px;
+
+    object-fit: contain;
+
+}
+
+
+.cabecalho-time h2 {
+
+    font-family: 'Bebas Neue';
+
+    font-size: 35px;
+
+}
+
+
+
+.lista-jogadores {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+
+
+.jogador {
+
+    background: #222;
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+}
+
+
+
+.jogador img {
+
+    width: 45px;
+
+    height: 45px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+}
+
+
+
+
+/* =================================
+   RODAPÉ
+================================= */
+
+
+footer {
+
+    margin-top: 40px;
+
+    background: #090909;
+
+    border-top: 3px solid var(--vermelho);
+
+    padding: 30px 20px 15px;
+
+}
+
+
+
+.footer-container {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 80px;
+
+    text-align: center;
+
+}
+
+
+
+.footer-bloco h3 {
+
+    font-family: 'Bebas Neue';
+
+    font-size: 28px;
+
+    margin-bottom: 10px;
+
+}
+
+
+
+.footer-bloco ul {
+
+    list-style: none;
+
+    color: #ccc;
+
+}
+
+
+
+.footer-bloco li {
+
+    margin: 5px 0;
+
+}
+
+
+
+.copyright {
+
+    text-align: center;
+
+    margin-top: 25px;
+
+    color: #777;
+
+    font-size: 13px;
+
+}
+
+
+
+
+/* =================================
+   RESPONSIVIDADE FINAL
+================================= */
+
+
+@media(max-width:700px){
+
+
+    .logo-area h1 {
+
+        font-size: 32px;
+
+    }
+
+
+    .banner {
+
+        height: 260px;
+
+    }
+
+
+    .banner-overlay {
+
+        left: 20px;
+
+        bottom: 25px;
+
+    }
+
+
+    .banner-overlay h2 {
+
+        font-size: 30px;
+
+    }
+
+
+    .banner-overlay p {
+
+        font-size: 13px;
+
+    }
+
+
+
+    .menu {
+
+        position: sticky;
+
+        top: 0;
+
+        z-index: 900;
+
+    }
+
+
+    .aba {
+
+        padding: 10px;
+
+        font-size: 12px;
+
+    }
+
+
+    .conteudo {
+
+        padding: 15px;
+
+    }
+
+
+    .lista-times {
+
+        grid-template-columns: repeat(2,1fr);
+
+    }
+
+
+
+    .card-time img {
+
+        width: 70px;
+
+        height: 70px;
+
+    }
+
+
+    .footer-container {
+
+        flex-direction: column;
+
+        gap: 30px;
+
+    }
+
+
+}
+
+

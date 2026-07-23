@@ -1,0 +1,26 @@
+{
+  "classificacao": [
+    {
+      "timeId": 1,
+      "grupo": "A",
+
+      "jogos": 0,
+      "vitorias": 0,
+      "empates": 0,
+      "derrotas": 0,
+
+      "golsPro": 0,
+      "golsContra": 0,
+      "saldoGols": 0,
+
+      "pontos": 0,
+
+      "aproveitamento": "0%",
+
+      "cartoesAmarelos": 0,
+      "cartoesVermelhos": 0,
+
+      "classificado": false
+    }
+  ]
+}
